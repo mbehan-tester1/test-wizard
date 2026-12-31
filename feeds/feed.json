@@ -1,17 +1,29 @@
 {
-  "title" : "Abby's site",
-  "authors" : [
+  "items" : [
     {
-      "name" : "Abby",
-      "url" : "https://mbehan-tester1.github.io/test-wizard"
+      "id" : "https://mbehan-tester1.github.io/test-wizard/index.html?post=b754807e-57cc-4cc9-b68e-bf2c0009cfc1",
+      "authors" : [
+        {
+          "url" : "https://mbehan-tester1.github.io/test-wizard",
+          "name" : "Abby"
+        }
+      ],
+      "summary" : "Woof",
+      "content_html" : "<article>\n  <p>Woof</p>\n</article>",
+      "date_published" : "2026-12-31T12:00:00Z",
+      "url" : "https://mbehan-tester1.github.io/test-wizard/index.html?post=b754807e-57cc-4cc9-b68e-bf2c0009cfc1"
     }
   ],
+  "feed_url" : "https://mbehan-tester1.github.io/test-wizard/feeds/feed.json",
+  "authors" : [
+    {
+      "url" : "https://mbehan-tester1.github.io/test-wizard",
+      "name" : "Abby"
+    }
+  ],
+  "language" : "en-US",
   "version" : "https://jsonfeed.org/version/1.1",
   "home_page_url" : "https://mbehan-tester1.github.io/test-wizard",
-  "language" : "en-US",
-  "items" : [
-
-  ],
-  "description" : "Swine",
-  "feed_url" : "https://mbehan-tester1.github.io/test-wizard/feeds/feed.json"
+  "title" : "Abby's site",
+  "description" : "Swine"
 }
