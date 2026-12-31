@@ -1,17 +1,17 @@
 {
-  "home_page_url" : "https://mbehan-tester1.github.io/test-wizard",
+  "title" : "Abby's site",
   "authors" : [
     {
-      "url" : "https://mbehan-tester1.github.io/test-wizard",
-      "name" : "Your name here"
+      "name" : "Abby",
+      "url" : "https://mbehan-tester1.github.io/test-wizard"
     }
   ],
-  "description" : "Your home on the internet.",
+  "version" : "https://jsonfeed.org/version/1.1",
+  "home_page_url" : "https://mbehan-tester1.github.io/test-wizard",
+  "language" : "en-US",
   "items" : [
 
   ],
-  "version" : "https://jsonfeed.org/version/1.1",
-  "feed_url" : "https://mbehan-tester1.github.io/test-wizard/feeds/feed.json",
-  "language" : "en-IE",
-  "title" : "Your site name"
+  "description" : "Swine",
+  "feed_url" : "https://mbehan-tester1.github.io/test-wizard/feeds/feed.json"
 }
